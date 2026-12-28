@@ -1,5 +1,4 @@
-# The Astral Archive
-Official site of AstralAzeta
-
+The official site of AstralAzeta
 - [Videos](videos)
 - [Projects](projects)
+- [About](about) 
